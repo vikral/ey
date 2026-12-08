@@ -1,0 +1,1 @@
+Install as a normal WordPress theme. This package is an automated conversion scaffold from the supplied static site.

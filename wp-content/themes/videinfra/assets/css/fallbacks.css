@@ -1,0 +1,32 @@
+.card-list--client.vi-carousel-fallback .js-carousel-list {
+    cursor: grab;
+    display: flex;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    touch-action: pan-x;
+    user-select: none;
+    -webkit-overflow-scrolling: touch;
+}
+
+.card-list--client.vi-carousel-fallback .js-carousel-list::-webkit-scrollbar {
+    display: none;
+}
+
+.card-list--client.vi-carousel-fallback .js-carousel-list.is-dragging {
+    cursor: grabbing;
+    scroll-behavior: auto;
+}
+
+.card-list--client.vi-carousel-fallback .js-carousel-item {
+    flex: 0 0 100%;
+    scroll-snap-align: start;
+}
+
+@media (min-width: 980px) {
+    .card-list--client.vi-carousel-fallback .js-carousel-item {
+        flex-basis: 50%;
+    }
+}
